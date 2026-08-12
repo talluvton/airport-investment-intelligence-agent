@@ -1,0 +1,31 @@
+{
+  "BTS_ONTIME": {
+    "source": "BTS On-Time Performance",
+    "prepared_from": "Official BTS monthly source files",
+    "period_start": "2025-06",
+    "loaded_through": "2026-06",
+    "official_latest_at_build": "2026-06",
+    "months_included": 13,
+    "airport_month_records": 4478,
+    "generated_at": "2026-08-12T20:14:52.158200+00:00"
+  },
+  "FAA_TAF": {
+    "source": "FAA Terminal Area Forecast",
+    "forecast_vintage": 2025,
+    "year_start": 1976,
+    "year_end": 2055,
+    "records": 239567,
+    "generated_at": "2026-08-12T13:29:00.557230+00:00"
+  },
+  "BTS_T100_SEGMENT": {
+    "source": "BTS T-100 Segment (All Carriers)",
+    "period_start": "2025-05",
+    "loaded_through": "2026-04",
+    "route_records": 41885,
+    "origin_airports": 1935,
+    "long_haul_threshold_miles": 2500,
+    "long_haul_definition": "Non-stop route distance >= 2,500 statute miles",
+    "flight_scope": "All BTS T-100 departures performed; passenger and cargo operations included",
+    "generated_at": "2026-08-12T17:53:14.092320+00:00"
+  }
+}
