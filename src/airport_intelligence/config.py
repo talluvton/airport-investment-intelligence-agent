@@ -1,5 +1,7 @@
 from pathlib import Path
 
+AGENT_MODEL = "gpt-5.6-sol"
+
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 DATA_DIR = PROJECT_ROOT / "data"

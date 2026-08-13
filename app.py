@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Any
 
 import gradio as gr
-from agents import Runner, SQLiteSession
+from agents import Runner, SQLiteSession, trace
 from dotenv import load_dotenv
 from openai import OpenAI
 
@@ -566,11 +566,19 @@ async def _run_agent_turn(
     session_hash = _require_session_hash(request)
     session = _get_session(session_hash)
 
-    result = await Runner.run(
-        airport_investment_agent,
-        user_text,
-        session=session,
-    )
+    with trace(
+        workflow_name="Airport Investment Intelligence",
+        group_id=session_hash,
+        metadata={
+            "interface": "gradio",
+            "agent": "airport_investment",
+        },
+    ):
+        result = await Runner.run(
+            airport_investment_agent,
+            user_text,
+            session=session,
+        )
 
     return str(result.final_output)
 
